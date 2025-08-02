@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGISTER</title>
+</head>
+<body>
+    
+    <form action="prac.html">
+<h1> REGISTER</h1>
+<hr>
+
+<label for="LName">Last Name</label>
+<input type="text" name="LName" placeholder="Input your LastName" required>
+<br>
+<br>
+<label for="FName">First Name</label>
+<input type="text" name="FirstName" placeholder="Input your FirstName" required>
+<br>
+<br>
+<label for="MInitial">Middle Inital</label>
+<input type="text" name="MiddleInitial" placeholder="Input your MiddleInitial" required>
+<br>
+<br>
+<label for="Password" >Password: </label>
+<input type="password" name="Password" placeholder="Enter your password">
+<br>
+<br>
+<label for="Email"> Email: </label>
+<input type="email" name="Email" placeholder="Enter your Email">
+<br>
+<br>
+<label for="Age"> Age: </label>
+<input type="range" name="Age" placeholder="Input your Age:" min="1" max="100">
+<br>
+<br>
+<label for="gender"> Gender: </label>
+<input type="radio" name="Gender" id="gender" value="male">
+<label for="gender"> Male</label>
+<input type="radio" name="Gender" id="gender" value="Female"> 
+<label for="gender"> Female</label>
+<br>
+<br>
+<label for="date"> Date of Birth: </label>
+<input type="Date" name="Date" id="date" placeholder="Enter your date of birth">
+<br>
+<br>
+<select name="location" id="location">
+    <option value="Select">Select your Country</option>
+    <option value="Phillippines">Phillippines</option>
+    <option value="Japan" > Japan</option>
+    <option value="korea" >Korea</option>
+    <option value="Canada"> Canada</option>
+    <option value="Switzerland" >Switzerland</option>
+</select>
+<br>
+<br>
+<input type="checkbox" name="terms" id="terms" value="agree" required>
+<label for="terms"> I agree to the terms and conditions</label> 
+
+<hr>
+<button type="register"><b>REGISTER</b></button>
+<button type="reset"><b>RESET</b></button>
+</form>
+</body>
+</html>
